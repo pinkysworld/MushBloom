@@ -26,17 +26,17 @@
     <div class="header"><a href="./">🍄 MushBloom</a></div>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="date">Last updated: February 9, 2026</p>
+        <p class="date">Last updated: November 30, 2026</p>
 
         <p>MushBloom ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our iOS application.</p>
 
         <h2>1. Information We Collect</h2>
-        <p><strong>MushBloom does not collect, store, or transmit any personal data to external servers.</strong> All your data stays on your device and, if you enable it, in your private iCloud account.</p>
+        <p><strong>MushBloom does not collect, store, or transmit any personal data to external servers.</strong> All your data is stored on your device.</p>
         <ul>
             <li><strong>Grow Data:</strong> Mushroom grow logs, photos, notes, environmental readings, and settings are stored locally on your device using Apple's SwiftData framework.</li>
-            <li><strong>iCloud Sync:</strong> If you enable iCloud sync, your data is stored in your personal iCloud account managed by Apple. We do not have access to your iCloud data.</li>
+            <li><strong>No iCloud sync:</strong> MushBloom does not sync your data to iCloud or any other cloud service. Version 1.2.2 removed the iCloud sync switch from Settings; in earlier versions this switch was on by default, but the app could not open a cloud store and always kept the data on the device only.</li>
             <li><strong>Photos:</strong> Photos you take or select are stored locally within the app. We do not upload photos to any server.</li>
-            <li><strong>Camera Access:</strong> The Contamination Photo Check uses your camera (or a photo you choose) to analyze an image. Images are processed on-device and are not transmitted anywhere.</li>
+            <li><strong>Camera Access:</strong> The photo check uses your camera (or a photo you choose with the system photo picker) to look at colors and textures in an image. Images are processed on-device and are not transmitted anywhere. The app does not request access to your photo library.</li>
         </ul>
 
         <h2>2. Information We Do NOT Collect</h2>
@@ -53,16 +53,17 @@
         <p>Purchases are processed entirely by Apple through the App Store. We do not have access to your payment information, Apple ID, or billing details. Apple's privacy policy governs these transactions.</p>
 
         <h2>4. Data Storage & Security</h2>
-        <p>All data is stored locally on your device using Apple's encrypted storage. If you use iCloud sync, your data is stored in your private iCloud database and is encrypted by Apple in transit and at rest.</p>
+        <p>All data is stored locally on your device and protected by the security features of iOS and iPadOS. If you back up your device with iCloud Backup or to a computer, Apple's backup includes the app's data according to your device settings; we have no access to these backups.</p>
 
         <h2>5. Data Deletion</h2>
-        <p>You can delete all your data at any time by:</p>
+        <p>You can delete your data at any time:</p>
         <ul>
-            <li>Deleting individual grows within the app</li>
-            <li>Using the "Delete All Data" option in Settings</li>
-            <li>Deleting the app from your device</li>
+            <li><strong>Single grows:</strong> delete a grow (with its photos, notes, harvests, readings and reminders) from the grow list or the grow's detail screen</li>
+            <li><strong>Batches:</strong> use "Delete All" in a batch to delete all grows of that batch</li>
+            <li><strong>Templates:</strong> delete templates in Settings → Grow Templates</li>
+            <li><strong>Everything:</strong> delete the app from your device; this removes all of its data from the device</li>
         </ul>
-        <p>If you have iCloud sync enabled, deleting data in the app will also remove it from iCloud.</p>
+        <p>There is no separate "Delete All Data" option in Settings. Because MushBloom keeps no data in iCloud or on our servers, there is no cloud copy to delete. Copies inside your own device backups (iCloud Backup or computer) are managed by Apple's backup settings.</p>
 
         <h2>6. Children's Privacy</h2>
         <p>MushBloom does not knowingly collect any information from children under 13. Please see the App Store listing for the current age rating.</p>
