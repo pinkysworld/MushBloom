@@ -2,7 +2,7 @@
 # GitHub Pages Configuration
 
 title: MushBloom
-description: The ultimate iOS companion app for mushroom cultivators
+description: A grow journal for mushroom cultivators on iPhone and iPad
 url: https://pinkysworld.github.io
 baseurl: /MushBloom
 theme: null
