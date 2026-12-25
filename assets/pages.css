@@ -1,0 +1,34 @@
+/* Help, support, privacy, terms and 404. Loaded after home.css. */
+.top nav a[aria-current]{text-decoration:underline}
+.doc{max-width:calc(46rem + 2*var(--pad));margin:0 auto;padding:clamp(44px,6vw,84px) var(--pad) 96px}
+.doc h1,.lost h1{font-size:clamp(2.8rem,6vw,4.6rem);line-height:.98;margin-bottom:18px}
+.over{color:var(--soft)}
+.intro{font-size:1.25rem;line-height:1.5}
+.date{color:var(--soft);margin-bottom:36px}
+.doc h2{font-size:clamp(1.9rem,3vw,2.4rem);line-height:1.1;margin:64px 0 18px;padding-top:18px;border-top:4px solid var(--slate)}
+.doc h3{font-size:1.15rem;line-height:1.35;margin:32px 0 8px}
+.doc p{margin-bottom:14px}
+.doc ul,.doc ol{padding-left:1.35em;margin-bottom:18px}
+.doc li{margin-bottom:8px;padding-left:.2em}
+.doc li::marker{color:var(--brown);font-weight:700}
+.doc a{color:var(--brown);overflow-wrap:anywhere}
+.doc code{font:.92em ui-monospace,Menlo,monospace;background:#eef2f4;padding:.1em .35em;border-radius:4px}
+.tip{border-left:4px solid var(--gold);padding:4px 0 4px 20px;margin:24px 0}
+.support-box{background:var(--slate);border-radius:18px;padding:clamp(24px,4vw,40px);margin:36px 0 28px}
+.doc .support-box h2,.doc .contact-box h2{margin:0 0 10px;padding:0;border:0}
+.support-box .email{font:700 clamp(2rem,5vw,3rem)/1.1 "MushBloom Narrow","Arial Narrow",sans-serif;margin:18px 0}
+.doc .support-box .email a{color:var(--ink)}
+.quick-links{display:flex;flex-wrap:wrap;gap:8px 32px}
+.doc .quick-links h3{margin:0;font-size:1.05rem}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:600;padding:14px 0}
+.faq summary:focus-visible{outline:3px solid var(--brown);outline-offset:2px;border-radius:3px}
+.faq details[open]{padding-bottom:6px}
+.contact-box{background:var(--deep);color:#eef3f6;border-radius:18px;padding:clamp(24px,4vw,40px);margin-top:72px}
+.doc .contact-box p:last-child{margin:0}
+.doc .contact-box a{color:var(--gold);font-size:1.2rem;font-weight:600}
+.contact-box a:focus-visible{outline-color:var(--gold)}
+footer p+p{margin-top:12px}
+.lost{background:var(--slate);min-height:100vh;display:grid;align-items:center;padding:var(--pad)}
+.lost p{font-size:1.2rem;margin-bottom:28px;max-width:32em}
+.lost a{font-weight:600}
